@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Célian Suchon, étudiant en 2e année de BUT GEII (Électronique et Systèmes Embarqués) à l'IUT Montpellier-Sète.">
+  <title>Célian Suchon | Portfolio — BUT GEII</title>
+
+  <!-- Polices modernes Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Feuille de style principale -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================================
+       BARRE DE NAVIGATION PRINCIPALE (5 ONGLETS)
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-container">
+      <a href="#accueil" class="brand-logo" aria-label="Retour à l'accueil">
+        <span class="logo-mark">CS</span>
+        <span class="logo-text">Célian Suchon</span>
+      </a>
+
+      <!-- Bouton menu mobile -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Liens des 5 onglets -->
+      <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+        <a href="#accueil" class="nav-link active">Accueil</a>
+        <a href="#profil" class="nav-link">Mon profil</a>
+        <a href="#projets" class="nav-link">Mes projets</a>
+        <a href="#experiences" class="nav-link">Mes expériences</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         1. ONGLET ACCUEIL
+    ========================================================== -->
+    <section id="accueil" class="hero-section">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        
+        <!-- Colonne gauche : Présentation & Actions -->
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            Recherche de stage • 8 semaines (3 mai – 25 juin 2027)
+          </div>
+
+          <h1 class="hero-title">
+            Célian <span class="text-accent">Suchon</span>
+          </h1>
+
+          <p class="hero-tagline">
+            Concevoir et vérifier des systèmes électroniques intelligents, du schéma électrique à la carte embarquée.
+          </p>
+
+          <p class="hero-description">
+            Étudiant en deuxième année de <strong>BUT Génie Électrique et Informatique Industrielle (GEII)</strong> à l’IUT Montpellier-Sète, spécialisé en <em>Électronique et Systèmes Embarqués</em>. Passionné par la complémentarité entre le matériel et la programmation bas niveau, j’aime transformer un besoin technique en un prototype fonctionnel et fiable.
+          </p>
+
+          <!-- Boutons d'action principaux -->
+          <div class="hero-actions">
+            <a href="documents/CV_Celian_Suchon_Stage.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+              Consulter / Télécharger mon CV
+            </a>
+
+            <a href="https://www.linkedin.com/in/celian-suchon" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              Profil LinkedIn
+            </a>
+          </div>
+
+          <!-- Repères rapides -->
+          <div class="hero-meta">
+            <span>📍 Grabels (34) & Aubenas (07)</span>
+            <span>🚗 Permis B — Véhiculé</span>
+          </div>
+        </div>
+
+        <!-- Colonne droite : Photo de profil -->
+        <div class="hero-visual reveal">
+          <div class="photo-wrapper">
+            <div class="photo-backdrop" aria-hidden="true"></div>
+            <div class="photo-frame">
+              <!-- Remplacez images/photo-profil.jpg par votre photo. 
+                   Si l'image n'est pas encore ajoutée, un visuel propre s'affiche automatiquement. -->
+              <img 
+                src="images/photo-profil.jpg" 
+                alt="Portrait de Célian Suchon" 
+                class="profile-photo"
+                onerror="this.style.display='none'; document.getElementById('photo-fallback').style.display='flex';"
+              >
+              <div id="photo-fallback" class="photo-fallback" style="display: none;">
+                <span class="fallback-initials">CS</span>
+                <span class="fallback-label">Photo de profil<br><strong>À REMPLIR</strong><br><small>(images/photo-profil.jpg)</small></span>
+              </div>
+            </div>
+            <div class="floating-card">
+              <span class="floating-code">BUT GEII • Parcours ESE</span>
+              <span class="floating-sub">IUT Montpellier-Sète</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. ONGLET MON PROFIL
+    ========================================================== -->
+    <section id="profil" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01. À propos de moi</span>
+          <h2 class="section-title">Mon profil</h2>
+          <p class="section-subtitle">
+            Issu d’un parcours scientifique tourné vers les mathématiques et l’informatique, je construis aujourd’hui un profil polyvalent à la croisée de l’électronique analogique, des systèmes embarqués et de l’informatique industrielle.
+          </p>
+        </div>
+
+        <div class="profile-grid">
+          <!-- Sous-partie 1 : Parcours scolaire -->
+          <article class="card profile-card span-2 reveal">
+            <div class="card-header">
+              <div class="icon-box">🎓</div>
+              <h3>Mon parcours scolaire</h3>
+            </div>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2025 – En cours</span>
+                  <h4>BUT Génie Électrique et Informatique Industrielle (GEII)</h4>
+                  <p class="timeline-place">IUT Montpellier-Sète — Montpellier (34)</p>
+                  <p class="timeline-desc">
+                    <strong>Parcours Électronique et Systèmes Embarqués (ESE).</strong> Apprentissage par la pratique via les Situations d’Apprentissage et d’Évaluation (SAÉ) : conception de cartes électroniques, programmation de microcontrôleurs, mesures sur banc de test et validation fonctionnelle.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-marker"></div>
+                <div class="timeline-content">
+                  <span class="timeline-date">2025</span>
+                  <h4>Baccalauréat Général — Mention Assez Bien</h4>
+                  <p class="timeline-place">Lycée Jules Froment — Aubenas (07)</p>
+                  <p class="timeline-desc">
+                    <strong>Spécialités Mathématiques et Numérique & Sciences Informatiques (NSI).</strong> Acquisition des bases en algorithmique, logique booléenne, programmation Python et modélisation scientifique.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sous-partie 2 : Compétences techniques et humaines -->
+          <article class="card profile-card reveal">
+            <div class="card-header">
+              <div class="icon-box">⚡</div>
+              <h3>Mes compétences</h3>
+            </div>
+            
+            <div class="skill-group">
+              <h4>Électronique & Systèmes Embarqués <span class="level-tag">Notions académiques</span></h4>
+              <ul class="clean-list">
+                <li>Microcontrôleurs <strong>STM32</strong> et programmation embarquée</li>
+                <li>Conception de schémas électroniques et <strong>routage PCB</strong></li>
+                <li>Instrumentation : prise de mesures au <strong>multimètre</strong> et à l’<strong>oscilloscope</strong></li>
+                <li><strong>Soudage</strong> et assemblage manuel de composants électroniques</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h4>Programmation <span class="level-tag">Notions académiques</span></h4>
+              <div class="pill-list">
+                <span class="pill">Langage C / C++</span>
+                <span class="pill">Python</span>
+                <span class="pill">VHDL</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h4>Qualités personnelles</h4>
+              <div class="pill-list">
+                <span class="pill pill-soft">Rigueur technique</span>
+                <span class="pill pill-soft">Autonomie</span>
+                <span class="pill pill-soft">Travail en équipe</span>
+                <span class="pill pill-soft">Adaptabilité</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sous-partie 3 : Logiciels maîtrisés -->
+          <article class="card profile-card reveal">
+            <div class="card-header">
+              <div class="icon-box">💻</div>
+              <h3>Logiciels maîtrisés</h3>
+            </div>
+            <p class="card-intro">
+              Environnements utilisés dans le cadre de mes travaux pratiques et projets à l’IUT <em>(utilisation académique)</em> :
+            </p>
+            <div class="software-grid">
+              <div class="software-item">
+                <strong>KiCad</strong>
+                <span>Schématique & routage PCB</span>
+              </div>
+              <div class="software-item">
+                <strong>STM32CubeIDE</strong>
+                <span>Développement & débogage C</span>
+              </div>
+              <div class="software-item">
+                <strong>PSIM & Qucs</strong>
+                <span>Simulation de circuits</span>
+              </div>
+              <div class="software-item">
+                <strong>Quartus</strong>
+                <span>Logique programmable / VHDL</span>
+              </div>
+              <div class="software-item">
+                <strong>Control Expert</strong>
+                <span>Automatisme industriel</span>
+              </div>
+              <div class="software-item">
+                <strong>Suite Office 365</strong>
+                <span>Rédaction technique & suivi</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sous-partie 4 : Centres d'intérêt -->
+          <article class="card profile-card reveal">
+            <div class="card-header">
+              <div class="icon-box">🏃</div>
+              <h3>Mes centres d’intérêt</h3>
+            </div>
+            <p class="card-intro">
+              Le sport occupe une place centrale dans mon équilibre personnel et nourrit mon goût pour l’effort, la stratégie et la régularité :
+            </p>
+            <ul class="sport-list">
+              <li>
+                <strong>Escrime (5 ans) :</strong> précision du geste, anticipation tactique et maîtrise de soi face à l’adversaire.
+              </li>
+              <li>
+                <strong>Football (3 ans) :</strong> esprit collectif, communication sur le terrain et solidarité.
+              </li>
+              <li>
+                <strong>Tennis (1 an) :</strong> réactivité, concentration et gestion des points importants.
+              </li>
+              <li>
+                <strong>Course à pied :</strong> entretien physique, endurance et goût du dépassement personnel.
+              </li>
+            </ul>
+          </article>
+
+          <!-- Sous-partie 5 : Associations et engagements -->
+          <article class="card profile-card reveal">
+            <div class="card-header">
+              <div class="icon-box">🤝</div>
+              <h3>Associations & engagements</h3>
+            </div>
+            <p class="card-intro">
+              Au-delà des cours, je m’investis dans la vie collective et étudiante afin de favoriser la cohésion et le dynamisme local :
+            </p>
+            <div class="engagement-list">
+              <div class="engagement-item">
+                <h4>Bureau des Étudiants (BDE)</h4>
+                <p>Participation à la vie associative étudiante au sein du département GEII. <span class="placeholder-tag">À REMPLIR : Rôle exact et actions organisées</span></p>
+              </div>
+              <div class="engagement-item">
+                <h4>Association des jeunes <span class="placeholder-tag">À REMPLIR : Nom de l'association</span></h4>
+                <p>Engagement associatif local. <span class="placeholder-tag">À REMPLIR : Missions et activités menées</span></p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. ONGLET MES PROJETS (4 COMPÉTENCES BUT GEII)
+    ========================================================== -->
+    <section id="projets" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02. Réalisations techniques & SAÉ</span>
+          <h2 class="section-title">Mes projets</h2>
+          <p class="section-subtitle">
+            Mes réalisations sont structurées autour des quatre grandes compétences du référentiel <strong>BUT GEII</strong>. Cliquez sur un projet pour explorer sa démarche complète.
+          </p>
+        </div>
+
+        <!-- Filtres interactifs par compétence -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrer les projets par compétence">
+          <button class="filter-btn active" data-filter="all">Toutes les compétences</button>
+          <button class="filter-btn" data-filter="concevoir">A. Concevoir</button>
+          <button class="filter-btn" data-filter="verifier">B. Vérifier</button>
+          <button class="filter-btn" data-filter="maintenir">C. Maintenir</button>
+          <button class="filter-btn" data-filter="implanter">D. Implanter</button>
+        </div>
+
+        <!-- COMPÉTENCE A : CONCEVOIR -->
+        <div class="competence-block reveal" data-category="concevoir">
+          <div class="competence-header">
+            <span class="competence-letter">A</span>
+            <div>
+              <h3>Concevoir</h3>
+              <p>Analyser un cahier des charges, élaborer l’architecture électronique et réaliser les schémas et circuits imprimés (PCB).</p>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Projet 1 : Capteur de température -->
+            <article class="project-card" data-project="capteur-temperature" tabindex="0" role="button" aria-label="Voir les détails du projet Capteur de température">
+              <div class="project-top">
+                <span class="project-type">SAÉ • Avril – Mai 2026</span>
+                <span class="ac-badge">AC11.01 / AC11.02 / AC11.03</span>
+              </div>
+              <h4>Capteur de température</h4>
+              <p class="project-excerpt">
+                Conception d’une carte électronique autour d’un capteur analogique LM335, acquisition du signal sur microcontrôleur STM32 en langage C et affichage thermique par LED.
+              </p>
+              <div class="project-tags">
+                <span>LM335</span>
+                <span>STM32 (C)</span>
+                <span>KiCad</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 2 : Robot suiveur de ligne -->
+            <article class="project-card" data-project="robot-suiveur" tabindex="0" role="button" aria-label="Voir les détails du projet Robot suiveur de ligne">
+              <div class="project-top">
+                <span class="project-type">SAÉ • Janv. – Mars 2026</span>
+                <span class="ac-badge">AC11.01 / AC11.02 / AC11.03</span>
+              </div>
+              <h4>Robot suiveur de ligne analogique / numérique</h4>
+              <p class="project-excerpt">
+                Étude fonctionnelle et réalisation d’une commande analogique (capteurs infrarouges, AOP, étage de puissance), suivie d’une évolution numérique pilotée par STM32.
+              </p>
+              <div class="project-tags">
+                <span>Capteurs IR</span>
+                <span>AOP</span>
+                <span>STM32</span>
+                <span>PCB</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 3 : Voiture télécommandée -->
+            <article class="project-card" data-project="voiture-telecommandee" tabindex="0" role="button" aria-label="Voir les détails du projet Voiture télécommandée">
+              <div class="project-top">
+                <span class="project-type">Projet tutoré • Sept. 2026 – En cours</span>
+                <span class="ac-badge">À REMPLIR (AC)</span>
+              </div>
+              <h4>Voiture télécommandée</h4>
+              <p class="project-excerpt">
+                Étude fonctionnelle de l’architecture électronique complète, développement d’une liaison sans fil radio HC-12 avec STM32 et conception des PCB sous KiCad.
+              </p>
+              <div class="project-tags">
+                <span>Radio HC-12</span>
+                <span>STM32</span>
+                <span>KiCad</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 4 : Tracker de lumière -->
+            <article class="project-card" data-project="tracker-lumiere" tabindex="0" role="button" aria-label="Voir les détails du projet Tracker de lumière">
+              <div class="project-top">
+                <span class="project-type">Projet GEII • Date : À REMPLIR</span>
+                <span class="ac-badge">AC11.02 / AC11.03</span>
+              </div>
+              <h4>Tracker de lumière</h4>
+              <p class="project-excerpt">
+                Projet axé sur l’asservissement et l’orientation lumineuse <span class="placeholder-inline">(Description détaillée : À REMPLIR)</span>.
+              </p>
+              <div class="project-tags">
+                <span>AC11.02</span>
+                <span>AC11.03</span>
+                <span>Outils : À REMPLIR</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 5 : Câblage domestique -->
+            <article class="project-card" data-project="cablage-domestique" tabindex="0" role="button" aria-label="Voir les détails du projet Câblage domestique">
+              <div class="project-top">
+                <span class="project-type">Projet GEII • Date : À REMPLIR</span>
+                <span class="ac-badge">AC11.02</span>
+              </div>
+              <h4>Câblage domestique</h4>
+              <p class="project-excerpt">
+                Réalisation et mise en œuvre d’une installation électrique résidentielle <span class="placeholder-inline">(Description détaillée : À REMPLIR)</span>.
+              </p>
+              <div class="project-tags">
+                <span>AC11.02</span>
+                <span>Électricité</span>
+                <span>Outils : À REMPLIR</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- COMPÉTENCE B : VÉRIFIER -->
+        <div class="competence-block reveal" data-category="verifier">
+          <div class="competence-header">
+            <span class="competence-letter">B</span>
+            <div>
+              <h3>Vérifier</h3>
+              <p>Élaborer et exécuter des protocoles de tests, effectuer des mesures physiques et valider la conformité d’un système.</p>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Projet 6 : Dé électronique -->
+            <article class="project-card" data-project="de-electronique" tabindex="0" role="button" aria-label="Voir les détails du projet Dé électronique">
+              <div class="project-top">
+                <span class="project-type">Projet GEII • Date : À REMPLIR</span>
+                <span class="ac-badge">AC12.01 / AC12.02 / AC12.03</span>
+              </div>
+              <h4>Dé électronique</h4>
+              <p class="project-excerpt">
+                Vérification fonctionnelle, tests et validation des signaux d’un dé électronique <span class="placeholder-inline">(Description détaillée : À REMPLIR)</span>.
+              </p>
+              <div class="project-tags">
+                <span>AC12.01</span>
+                <span>AC12.02</span>
+                <span>AC12.03</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 7 : Malaxeur -->
+            <article class="project-card" data-project="malaxeur" tabindex="0" role="button" aria-label="Voir les détails du projet Malaxeur">
+              <div class="project-top">
+                <span class="project-type">Projet GEII • Date : À REMPLIR</span>
+                <span class="ac-badge">AC12.02 / AC12.03</span>
+              </div>
+              <h4>Malaxeur</h4>
+              <p class="project-excerpt">
+                Contrôle, essais et validation du fonctionnement d’un système de malaxage <span class="placeholder-inline">(Description détaillée : À REMPLIR)</span>.
+              </p>
+              <div class="project-tags">
+                <span>AC12.02</span>
+                <span>AC12.03</span>
+                <span>Outils : À REMPLIR</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+
+            <!-- Projet 8 : Testeur de batterie -->
+            <article class="project-card" data-project="testeur-batterie" tabindex="0" role="button" aria-label="Voir les détails du projet Testeur de batterie">
+              <div class="project-top">
+                <span class="project-type">Projet GEII • Date : À REMPLIR</span>
+                <span class="ac-badge">À REMPLIR (AC)</span>
+              </div>
+              <h4>Testeur de batterie</h4>
+              <p class="project-excerpt">
+                Mesure et évaluation de l’état de charge / santé d’une batterie <span class="placeholder-inline">(Description détaillée : À REMPLIR)</span>.
+              </p>
+              <div class="project-tags">
+                <span>Mesures</span>
+                <span>Validation</span>
+                <span>Outils : À REMPLIR</span>
+              </div>
+              <span class="project-cta">Découvrir l'étude détaillée →</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- COMPÉTENCES C & D : MAINTENIR ET IMPLANTER -->
+        <div class="dual-competence-grid">
+          <!-- COMPÉTENCE C : MAINTENIR -->
+          <div class="competence-block reveal" data-category="maintenir">
+            <div class="competence-header">
+              <span class="competence-letter">C</span>
+              <div>
+                <h3>Maintenir</h3>
+                <p>Diagnostiquer un dysfonctionnement et assurer la maintenance préventive ou corrective d’un équipement.</p>
+              </div>
+            </div>
+            <div class="empty-project-card">
+              <div class="empty-icon">🔧</div>
+              <h4>Rubrique en cours d'enrichissement</h4>
+              <p>Aucun projet n’est encore renseigné pour cette compétence. Un projet de maintenance sera prochainement ajouté au fil de ma formation en BUT GEII.</p>
+            </div>
+          </div>
+
+          <!-- COMPÉTENCE D : IMPLANTER -->
+          <div class="competence-block reveal" data-category="implanter">
+            <div class="competence-header">
+              <span class="competence-letter">D</span>
+              <div>
+                <h3>Implanter</h3>
+                <p>Installer, intégrer et mettre en service un système électrique ou embarqué dans son environnement.</p>
+              </div>
+            </div>
+            <div class="empty-project-card">
+              <div class="empty-icon">📐</div>
+              <h4>Projet à venir</h4>
+              <p>Cet emplacement est réservé à mes prochaines réalisations d’intégration et de mise en service matérielle ou logicielle.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. ONGLET MES EXPÉRIENCES
+    ========================================================== -->
+    <section id="experiences" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03. Parcours professionnel</span>
+          <h2 class="section-title">Mes expériences</h2>
+          <p class="section-subtitle">
+            Chaque expérience — qu’elle soit liée au terrain technique ou au rythme exigeant des emplois saisonniers — a renforcé mon sens des responsabilités, mon organisation et ma capacité à m’intégrer rapidement dans une équipe.
+          </p>
+        </div>
+
+        <div class="experience-list">
+          <!-- Expérience 1 : Coursier -->
+          <article class="exp-card reveal">
+            <div class="exp-sidebar">
+              <span class="exp-badge">Job d’été</span>
+              <span class="exp-date">Juillet 2026 – Août 2026</span>
+              <h3 class="exp-role">Coursier</h3>
+              <p class="exp-company">Centre Hospitalier d’Ardèche Méridionale — Aubenas (07)</p>
+            </div>
+            <div class="exp-body">
+              <div class="exp-block">
+                <h4>Missions & responsabilités</h4>
+                <p>
+                  Assurer la liaison logistique quotidienne entre les différents pôles et services de l’établissement hospitalier. J’avais la responsabilité d’organiser mes tournées en autonomie, de garantir le respect strict des délais d’acheminement et d’appliquer rigoureusement les protocoles d’hygiène et de sécurité propres au milieu médical.
+                </p>
+              </div>
+              <div class="exp-block">
+                <h4>Ce que cette expérience m’a apporté</h4>
+                <p>
+                  Travailler au sein d’un hôpital demande une grande fiabilité : chaque livraison s’inscrit dans la continuité des soins. Cette expérience m’a appris à gérer mes priorités avec sang-froid, à faire preuve d’une autonomie complète et à communiquer efficacement avec des interlocuteurs variés.
+                </p>
+              </div>
+              <div class="pill-list">
+                <span class="pill">Autonomie</span>
+                <span class="pill">Gestion des délais</span>
+                <span class="pill">Rigueur protocolaire</span>
+                <span class="pill">Sens du service</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Expérience 2 : Stage Enedis -->
+          <article class="exp-card reveal">
+            <div class="exp-sidebar">
+              <span class="exp-badge exp-badge-tech">Stage</span>
+              <span class="exp-date">Février 2025</span>
+              <h3 class="exp-role">Stage découverte — Réseau électrique</h3>
+              <p class="exp-company">Enedis — Aubenas (07)</p>
+            </div>
+            <div class="exp-body">
+              <div class="exp-block">
+                <h4>Missions & responsabilités</h4>
+                <p>
+                  Immersion auprès des équipes techniques chargées de l’exploitation du réseau public de distribution d’électricité. Observation concrète des opérations de maintenance préventive, découverte des procédures de diagnostic et suivi des interventions de dépannage sur le terrain, dans le strict respect des règles de sécurité électrique.
+                </p>
+              </div>
+              <div class="exp-block">
+                <h4>Ce que cette expérience m’a apporté</h4>
+                <p>
+                  Ce stage a constitué mon premier contact direct avec les réalités industrielles du génie électrique. Il m’a permis de mesurer l’importance de la méthode, de la prévention des risques et de la coordination d’équipe lors d’interventions techniques, confirmant pleinement mon choix de m’orienter vers le BUT GEII.
+                </p>
+              </div>
+              <div class="pill-list">
+                <span class="pill">Sécurité électrique</span>
+                <span class="pill">Maintenance réseau</span>
+                <span class="pill">Observation terrain</span>
+                <span class="pill">Esprit d’analyse</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Expérience 3 : Plonge -->
+          <article class="exp-card reveal">
+            <div class="exp-sidebar">
+              <span class="exp-badge">Job d’été</span>
+              <span class="exp-date">Période : À REMPLIR</span>
+              <h3 class="exp-role">Équipier en plonge (Restauration)</h3>
+              <p class="exp-company">Entreprise / Établissement : À REMPLIR</p>
+            </div>
+            <div class="exp-body">
+              <div class="exp-block">
+                <h4>Missions & responsabilités</h4>
+                <p>
+                  Gestion du nettoyage, de l’entretien et du rangement de la vaisselle ainsi que du matériel de cuisine durant les services <span class="placeholder-inline">(Missions complémentaires : À REMPLIR)</span>. Maintien permanent de la propreté de l’espace de travail selon les normes d’hygiène en vigueur et soutien logistique à la brigade.
+                </p>
+              </div>
+              <div class="exp-block">
+                <h4>Ce que cette expérience m’a apporté</h4>
+                <p>
+                  La plonge en restauration est une véritable école de l’endurance et de la réactivité. Elle m’a appris à garder un rythme soutenu aux heures de pointe, à rester organisé sous pression et à cultiver une solidarité immédiate avec l’ensemble de l’équipe.
+                </p>
+              </div>
+              <div class="pill-list">
+                <span class="pill">Résistance au stress</span>
+                <span class="pill">Esprit d’équipe</span>
+                <span class="pill">Organisation</span>
+                <span class="pill">Réactivité</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ONGLET CONTACT
+    ========================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04. Échangeons ensemble</span>
+          <h2 class="section-title">Contact</h2>
+          <p class="section-subtitle">
+            Vous recherchez un stagiaire motivé en électronique et systèmes embarqués pour la période du <strong>3 mai au 25 juin 2027</strong>, ou vous souhaitez simplement échanger autour de mes projets ? N’hésitez pas à me contacter.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Coordonnées directes -->
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Mes coordonnées</h3>
+              <p class="contact-intro">
+                Disponible par téléphone, par courriel ou sur LinkedIn. Mobile sur les secteurs de <strong>Montpellier / Grabels (34)</strong> et <strong>Aubenas (07)</strong>.
+              </p>
+
+              <div class="contact-items">
+                <div class="contact-item">
+                  <div class="contact-icon">✉️</div>
+                  <div>
+                    <span class="contact-label">Adresse mail</span>
+                    <a href="mailto:celian.suchon@etu.umontpellier.fr" class="contact-value" id="email-text">celian.suchon@etu.umontpellier.fr</a>
+                    <button type="button" class="copy-btn" id="copy-email-btn">Copier l’adresse</button>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">📞</div>
+                  <div>
+                    <span class="contact-label">Téléphone</span>
+                    <a href="tel:+33630764660" class="contact-value">06 30 76 46 60</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">🔗</div>
+                  <div>
+                    <span class="contact-label">LinkedIn</span>
+                    <a href="https://www.linkedin.com/in/celian-suchon" target="_blank" rel="noopener noreferrer" class="contact-value">linkedin.com/in/celian-suchon</a>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">📍</div>
+                  <div>
+                    <span class="contact-label">Localisation & mobilité</span>
+                    <span class="contact-value-static">Grabels (34790) / Aubenas (07200)<br><small>Permis B — Véhiculé</small></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formulaire de contact -->
+          <div class="contact-form-wrapper reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <h3>Envoyer un message</h3>
+
+              <div class="form-group">
+                <label for="sender-name">Nom et prénom *</label>
+                <input type="text" id="sender-name" name="name" placeholder="Ex. Camille Martin" required>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Adresse mail *</label>
+                <input type="email" id="sender-email" name="email" placeholder="Ex. camille.martin@entreprise.fr" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message-subject">Objet du message *</label>
+                <input type="text" id="message-subject" name="subject" placeholder="Ex. Proposition de stage BUT GEII — Mai 2027" required>
+              </div>
+
+              <div class="form-group">
+                <label for="message-body">Votre message *</label>
+                <textarea id="message-body" name="message" rows="5" placeholder="Bonjour Célian, je souhaiterais échanger avec vous concernant..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Envoyer le message
+              </button>
+
+              <!-- Zone de retour utilisateur (validation / confirmation) -->
+              <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       PIED DE PAGE
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="current-year"></span> <strong>Célian Suchon</strong> — Portfolio BUT GEII (Électronique & Systèmes Embarqués).</p>
+      <div class="footer-links">
+        <a href="#accueil">Haut de page ↑</a>
+        <a href="https://www.linkedin.com/in/celian-suchon" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="documents/CV_Celian_Suchon_Stage.pdf" target="_blank" rel="noopener noreferrer">CV PDF</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FENÊTRE MODALE POUR LES DÉTAILS DES PROJETS
+  ========================================================== -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-container">
+      <button class="modal-close" id="modal-close" aria-label="Fermer la fenêtre">✕</button>
+      <div id="modal-body" class="modal-body">
+        <!-- Contenu injecté dynamiquement par script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Script JavaScript principal -->
+  <script src="script.js"></script>
+</body>
+</html>
